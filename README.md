@@ -66,13 +66,13 @@
 
 Resend is a developer-first email API platform that simplifies sending and managing transactional and marketing emails. It provides a clean REST API with bearer token authentication, supporting email sending, domain management, API key management, audience and contact management, and broadcast campaigns. Resend offers SDKs for Node.js, Python, Go, Ruby, PHP, Java, .NET, Rust, Elixir, and more, along with a React Email library and official MCP server.
 
-**Areas:** Email · Developer Tools · Transactional Email · Marketing Email
+**Areas:** Email · Developer Tools · Transactional Email · Marketing Email · API
 
 ## Resend on APIs.io
 
 Everything profiled for Resend is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/resend/](https://apis.io/providers/resend/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (17)
 
 - [Resend Audiences API](https://apis.io/apis/resend/resend-audiences-api/) — Create and manage Audiences through the Resend API.
 - [Resend Broadcasts API](https://apis.io/apis/resend/resend-broadcasts-api/) — The Broadcasts API from Resend — 2 operation(s) for broadcasts.
@@ -80,15 +80,27 @@ Everything profiled for Resend is published on APIs.io rather than in this repos
 - [Resend Emails API](https://apis.io/apis/resend/resend-emails-api/) — Start sending emails through the Resend API.
 - [Resend Send API](https://apis.io/apis/resend/resend-send-api/) — The Send API from Resend — 1 operation(s) for send.
 - [Resend APIS API](https://apis.io/apis/resend/resend-apis-api/) — The Apis API from Resend — 2 operation(s) for apis.
+- [Resend API keys API](https://apis.io/apis/resend/resend-api-keys-api/) — The API keys API from Resend, for api keys.
+- [Resend Automations API](https://apis.io/apis/resend/resend-automations-api/) — Create and manage Automations through the Resend API.
+- [Resend Contact Properties API](https://apis.io/apis/resend/resend-contact-properties-api/) — Create and manage Contact Properties through the Resend API.
+- [Resend Contacts API](https://apis.io/apis/resend/resend-contacts-api/) — Create and manage Contacts through the Resend API.
+- [Resend Events API](https://apis.io/apis/resend/resend-events-api/) — Create and manage Events through the Resend API.
+- [Resend Logs API](https://apis.io/apis/resend/resend-logs-api/) — Retrieve API request logs through the Resend API.
+- [Resend Receiving Emails API](https://apis.io/apis/resend/resend-receiving-emails-api/) — Retrieve and manage received emails and attachments through the Resend API.
+- [Resend Segments API](https://apis.io/apis/resend/resend-segments-api/) — Create and manage Segments through the Resend API.
+- [Resend Templates API](https://apis.io/apis/resend/resend-templates-api/) — Create and manage Templates through the Resend API.
+- [Resend Topics API](https://apis.io/apis/resend/resend-topics-api/) — Create and manage Topics through the Resend API.
+- [Resend Webhooks API](https://apis.io/apis/resend/resend-webhooks-api/) — Create and manage Webhooks through the Resend API.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Resend Webhooks](https://apis.io/asyncapis/resend/resend-webhooks/)
 - [Resend Webhooks](https://apis.io/asyncapis/resend/resend-webhooks-asyncapi/)
 
 #### Event channels (1)
@@ -96,12 +108,6 @@ Event-driven and webhook contracts.
 Individual events and webhooks the provider emits.
 
 - [/](https://apis.io/channels/resend/untitled/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/resend/](https://apis.io/graphqls/resend/resend-graphql/)
 
 #### MCP servers (2)
 
@@ -119,6 +125,12 @@ Agent skills built on the API.
 - [react-email](https://apis.io/agent-skills/resend/react-email/)
 - [resend](https://apis.io/agent-skills/resend/resend/)
 - [resend-cli](https://apis.io/agent-skills/resend/resend-cli/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Resend Agentic Access](https://apis.io/agentic-access/resend/resend-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -184,6 +196,18 @@ Postman and Open Collection request collections.
 - [Resend Send API](https://apis.io/collections/resend/postman-resend-send-api/)
 - …and 1 more published on APIs.io
 
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Resend Apis Api Phrasing Overlay](https://apis.io/overlays/resend/resend-apis-api-phrasing-overlay/)
+- [Resend Audiences Api Phrasing Overlay](https://apis.io/overlays/resend/resend-audiences-api-phrasing-overlay/)
+- [Resend Broadcasts Api Phrasing Overlay](https://apis.io/overlays/resend/resend-broadcasts-api-phrasing-overlay/)
+- [Resend Domains Api Phrasing Overlay](https://apis.io/overlays/resend/resend-domains-api-phrasing-overlay/)
+- [Resend Emails Api Phrasing Overlay](https://apis.io/overlays/resend/resend-emails-api-phrasing-overlay/)
+- [Resend Openapi Overlay](https://apis.io/overlays/resend/resend-openapi-overlay/)
+- [Resend Send Api Phrasing Overlay](https://apis.io/overlays/resend/resend-send-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -192,19 +216,21 @@ Spectral rulesets for the provider's contracts.
 - [Resend — jsonschema rules](https://apis.io/rules/resend/resend-jsonschema-spectral-rules/)
 - [Resend API Rules](https://apis.io/rules/resend/resend-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Resend Authentication](https://apis.io/security/resend/resend-authentication/)
 - [Resend Domain Security](https://apis.io/security/resend/resend-domain-security/)
 - [Resend Trust Center](https://apis.io/security/resend/resend-trust-center/)
 - [Resend Vulnerability Disclosure](https://apis.io/security/resend/resend-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Resend Plans Pricing](https://apis.io/plans/resend/resend-plans-pricing/)
+- [Resend Price Estimates](https://apis.io/plans/resend/resend-price-estimates/)
 
 #### Rate limits (1)
 
@@ -223,27 +249,32 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.resend.com/)
+- [Documentation](https://resend.com/docs/introduction)
 - [Pricing](https://resend.com/pricing)
+- [Support](https://resend.com/support)
 - [Changelog](https://resend.com/changelog)
 - [Blog](https://resend.com/blog)
 - [Security](https://resend.com/security)
+- [Compliance](https://resend.com/security)
+- [Terms of service](https://resend.com/legal/terms-of-service)
+- [Privacy policy](https://resend.com/legal/privacy-policy)
 - [GitHub](https://github.com/resend)
 - [Status](https://resend-status.com/)
 
 ## API Evangelist rating
 
-**Kin Score 52.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 66.7 |
+| Contract quality | 67.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 63.2 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 43.3 |
-| Access clarity | 39.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 49.4** — agent-ready (gated down from agent-native)
+**Agent readiness 53.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -254,12 +285,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -268,6 +299,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.5** — Horizontal (data, software, accessibility, platform)
 
