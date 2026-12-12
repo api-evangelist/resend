@@ -132,13 +132,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Resend Agentic Access](https://apis.io/agentic-access/resend/resend-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (60)
 
 The data models the API reads and writes.
 
 - [Resend Audience](https://apis.io/schemas/resend/resend-audience/)
+- [Automation](https://apis.io/schemas/resend/resend-automation/)
+- [AutomationRun](https://apis.io/schemas/resend/resend-automation-run/)
+- [CreateApiKeyRequest](https://apis.io/schemas/resend/resend-create-api-key-request/)
+- [CreateApiKeyResponse](https://apis.io/schemas/resend/resend-create-api-key-response/)
+- [CreateAutomationRequest](https://apis.io/schemas/resend/resend-create-automation-request/)
+- [CreateContactOptions](https://apis.io/schemas/resend/resend-create-contact-options/)
+- [CreateContactPropertyOptions](https://apis.io/schemas/resend/resend-create-contact-property-options/)
+- [CreateContactPropertyResponseSuccess](https://apis.io/schemas/resend/resend-create-contact-property-response-success/)
+- [CreateEventRequest](https://apis.io/schemas/resend/resend-create-event-request/)
+- [CreateSegmentOptions](https://apis.io/schemas/resend/resend-create-segment-options/)
+- [CreateSegmentResponseSuccess](https://apis.io/schemas/resend/resend-create-segment-response-success/)
+- [CreateTemplateRequest](https://apis.io/schemas/resend/resend-create-template-request/)
+- [CreateTopicOptions](https://apis.io/schemas/resend/resend-create-topic-options/)
+- [CreateTopicResponseSuccess](https://apis.io/schemas/resend/resend-create-topic-response-success/)
+- [CreateWebhookRequest](https://apis.io/schemas/resend/resend-create-webhook-request/)
+- [CreateWebhookResponse](https://apis.io/schemas/resend/resend-create-webhook-response/)
+- [DeleteApiKeyResponse](https://apis.io/schemas/resend/resend-delete-api-key-response/)
+- [DeleteWebhookResponse](https://apis.io/schemas/resend/resend-delete-webhook-response/)
 - [Resend Domain](https://apis.io/schemas/resend/resend-domain/)
+- [DuplicateTemplateResponseSuccess](https://apis.io/schemas/resend/resend-duplicate-template-response-success/)
 - [Resend Email](https://apis.io/schemas/resend/resend-email/)
+- [Event](https://apis.io/schemas/resend/resend-event/)
+- [GetContactPropertyResponseSuccess](https://apis.io/schemas/resend/resend-get-contact-property-response-success/)
+- [GetContactResponseSuccess](https://apis.io/schemas/resend/resend-get-contact-response-success/)
+- …and 35 more published on APIs.io
 
 #### JSON Structure (1)
 
